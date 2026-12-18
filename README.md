@@ -81,7 +81,7 @@ The project focuses on demonstrating an accessible, resident-centred approach to
 
 ## 👥 Team
 
-Developed by a team of four first-year Software Engineering students for the Sime Darby Property University Hackathon 2026.
+Developed by a team of four first-year Software Engineering students
 
 ## ♻️ Our Vision
 
