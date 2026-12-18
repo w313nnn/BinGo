@@ -75,8 +75,6 @@ BinGo aims to:
 
 ## 🚧 Project Status
 
-BinGo is being developed as part of the **Sime Darby Property University Hackathon 2026**.
-
 The project focuses on demonstrating an accessible, resident-centred approach to waste identification, recycling discovery, and waste collection coordination. Some features may use simulated data or prototype workflows for demonstration purposes.
 
 ## 👥 Team
